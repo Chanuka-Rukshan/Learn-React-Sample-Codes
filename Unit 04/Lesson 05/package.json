@@ -1,0 +1,18 @@
+{
+  "name": "my-test",
+  "version": "1.0.0",
+  "description": "",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write \"src/**/*.{js,jsx}\"",
+    "lint": "eslint \"src/**/*.{js,jsx}\" --quiet" 
+  },
+  "keywords": [],
+  "devDependencies": {
+    "eslint": "8.56",
+    "eslint-config-prettier": "8.10",
+    "prettier": "^3.10.3"
+  }
+}

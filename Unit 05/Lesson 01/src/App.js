@@ -1,0 +1,17 @@
+import React from "react";
+import StudentCard from "./components/StudentCard";
+import "./App.css";
+
+function App() {
+  return (
+    <div>
+      <h1>My React App</h1>
+      {/* <StudentCard student={{ name: "Amal", age: 20, hometown: "Gampaha" }} />  */}
+      <StudentCard name="Amal" age={20} hometown="Gampaha" />
+      <StudentCard name="Kamal" age={25} hometown="Colombo" />
+      <StudentCard name="Chanuka" age={22} hometown="Kalutara" />
+    </div>
+  );
+}
+
+export default App;
